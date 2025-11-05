@@ -1,0 +1,29 @@
+fastapi
+uvicorn
+python-dotenv
+aiohttp
+beautifulsoup4
+
+# Gemini-compatible LLM wrapper
+autogen-ext>=0.1.0
+
+# Core agent orchestration and FunctionTool
+autogen-core>=0.1.0
+
+# Optional: if you're using OpenAI fallback or legacy tools
+openai>=1.0.0
+
+
+#pip install git+https://github.com/microsoft/autogen.git@v0.1.1
+
+
+
+#autogen-agentchat==0.7.5
+#autogen-core==0.7.5
+#autogen-ext==0.7.5
+#fastapi
+#uvicorn
+#python-dotenv
+#aiohttp
+#beautifulsoup4
+#openai
